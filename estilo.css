@@ -1,0 +1,18 @@
+body{
+    background-color: aquamarine;
+}
+.hero{
+background-color: linear-gradient (blanchedalmond, aqua, palevioletred);
+color: black;
+padding: 120px 0;
+text-align: center;
+}
+.footer{
+    background: paleturquoise;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 60px;
+}
+
+
